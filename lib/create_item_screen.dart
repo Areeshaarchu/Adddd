@@ -180,7 +180,7 @@ class _CreateItemScreenState extends State<CreateItemScreen> {
         }
       } else {
         print('Upload failed with status: ${response.statusCode}');
-        print('Upload response: $responseBody');
+        print('Upload : $responseBody');
       }
     } catch (e) {
       print('Error uploading image: $e');
